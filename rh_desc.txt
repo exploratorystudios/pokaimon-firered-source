@@ -1,0 +1,22 @@
+Pokémon FireRed: Neural Trainer AI gives the game's trainer battles a fresh challenge while keeping the original adventure intact.
+
+In the original Pokémon FireRed, enemy trainers can make baffling choices, waste turns on moves that accomplish little, overlook an easy knockout, or switch at the wrong time. This hack gives capable trainers a new battle AI powered by a neural network trained from simulated playthroughs. It weighs damage, accuracy, status and setup moves, healing, speed, remaining health, possible switches, and the condition of both teams before choosing an action.
+
+The AI is built specifically for FireRed's Generation III mechanics. It can account for abilities, held items, weather, screens, entry hazards, immunities, and other effects that can change the value of a move or switch. Trainers are more likely to finish a weakened Pokémon, choose an effective attack, make a useful switch, or use a support move when it can genuinely help.
+
+The goal is not to turn every opponent into a perfect competitive player. Trainers can still take risks, use status and setup moves, and occasionally surprise you. Battles simply feel more purposeful and less predictable. Gym Leaders, your rival, the Elite Four, and other trainers that normally use FireRed's stronger AI benefit from the neural network whenever they choose a move or consider switching.
+
+Wild Pokémon retain their normal behavior, and the story, maps, encounters, Pokémon data, and general balance remain faithful to Pokémon FireRed. This makes the hack suitable for a regular playthrough as well as for returning players who want the familiar Kanto adventure with opponents that put up a more interesting fight.
+
+Features:
+
+- Smarter move choices for enemy trainers
+- Better recognition of possible knockout moves
+- Intelligent switching during single battles
+- More sensible use of status, healing, and stat-changing moves
+- Awareness of accuracy, speed, health, and remaining team members
+- Support for abilities, held items, weather, screens, and entry hazards
+- Disabled and unavailable actions are handled correctly
+- Original Pokémon FireRed adventure and game balance preserved
+
+This patch is intended for the standard English Pokémon FireRed ROM (sha1 41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc).
