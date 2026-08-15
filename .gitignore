@@ -97,3 +97,7 @@ firered_ai_results-*/
 # Screenshots
 /pokefirered_ai-*.png
 /pokefirered-*.png
+
+# Release-page description, kept local
+rh_desc.txt
+rh-desc.txt

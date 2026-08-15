@@ -1,5 +1,8 @@
 # PokAImon Fire Red
 
+
+[Click here to download the ips patch!](https://www.romhacking.net/hacks/9894/)
+
 Pokémon FireRed with a learned neural-network policy for enemy trainer battles. The policy was distilled from a search-based heuristic teacher over simulated playthroughs and is compiled directly into the Game Boy Advance ROM.
 
 The original Kanto adventure, maps, encounters, Pokémon data, and general game balance are preserved. Trainers that normally opt into FireRed's stronger `AI_SCRIPT_CHECK_VIABILITY` logic instead use the learned policy in single battles for both move choice and switching. Wild battles and double-battle AI retain their original behavior.
@@ -23,7 +26,6 @@ The deployed network is **116 -> 96 -> 9** with a ReLU hidden layer. Its nine ou
 - `models/firered116_v1.npz` - matching pretrained model archive
 - `tools/ai/` - simulator, data generation, training, export, differential tests, and benchmarks
 - `notebooks/pokefirered_ai_training.ipynb` - remote training notebook
-- `rh_desc.txt` - release-page description
 
 The model archive and generated C weight header are both included, so cloning this repository is enough to build the deployed policy or inspect and re-export it. Generated datasets are intentionally omitted because they are large and can be reproduced by the included pipeline.
 
